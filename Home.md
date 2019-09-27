@@ -4,7 +4,7 @@ the basis of the solution proposed to increase the usability of [CoExp R suite-o
 (**Author:** [Juan A. Botía](https://github.com/juanbot)).
 
 ## Why a web-based user-interface?
-Over the last few decades, the Internet has experienced huge growth, [reaching 2160 million users only in Asia](www.internetworldstats.com/stats.htm). In addition, due to the huge expansion of mobile devices, is undeniable that a web-page format is the most well-known and accepted way of browsing the Internet around the world. In this sense, a web-page structure was chosen to make [CoExp R suite-of-packages](https://github.com/juanbot/CoExpNets) 
+Over the last few decades, the Internet has experienced huge growth, [reaching 2160 million users only in Asia](www.internetworldstats.com/stats.htm) in 2018. In addition, due to the huge expansion of mobile devices, is undeniable that a web-page format is the most well-known and accepted way of browsing the Internet around the world. In this sense, a web-page structure was chosen to make [CoExp R suite-of-packages](https://github.com/juanbot/CoExpNets) 
 (author: [Juan A. Botía](https://github.com/juanbot)) it easily accessible to every potential user around the world, at any time and from anywhere they decide to do so.
 
 ## Building CoExp web user-interface
