@@ -6,7 +6,7 @@ To install the latest stable version from CRAN, we can type the following comman
 ```
 install.packages("plumber")
 ```
-On the contrary, if we prefer to install the latest development version from GitHub:
+On the contrary, if we prefer to install the latest development version from GitHub, we can type:
 ```
 devtools::install_github("trestletech/plumber")
 ```
