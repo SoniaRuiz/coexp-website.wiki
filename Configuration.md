@@ -22,7 +22,7 @@ All steps and code snippets shown in the present document have been tested in a 
 * Operating system: CentOS Linux 7 (Core)
 * Apache HTTP Server: Apache/2.4.6 (CentOS)
 * R version 3.5.1 (2018-07-02) -- "Feather Spray".
-* [CoExp R suit-of-packages](https://github.com/juanbot/CoExpNets) (author: [Juan A. Botía](https://github.com/juanbot/)) installed.
+* [CoExp R suit-of-packages](https://github.com/juanbot/CoExpNets) (author: [Juan A. Botía](https://github.com/juanbot/)) previously installed.
 
 
 To test whether your server meets the criteria above, you may want to type the following commands in your LINUX terminal:
