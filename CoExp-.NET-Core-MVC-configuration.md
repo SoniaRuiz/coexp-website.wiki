@@ -8,13 +8,13 @@ $ cd CoExp/
 $ git clone https://github.com/SoniaRuiz/CoExp_Web.git
 ```
 
-Next, we build the package solution:
+Next, we need to build the package solution (this step is essential to generate all CoExp webpage libraries):
 ```
 $ cd ./CoExp_Web/
 $ dotnet publish -f netcoreapp2.1 -c Release
 ```
 
-Now, we have all MVC libraries generated and ready to be served on a web server. However, .NET Core framework uses a Kestrel server natively thus, we first need to create a Kestrel service able to find our CoExp webpage libraries and serve them. We can approach this step by typing the commands below:
+If everything has gone as expected, we should have all MVC libraries generated and ready to be served on a web server. However, .NET Core framework natively uses a Kestrel server, therefore, we first need to create a Kestrel service able to find our CoExp webpage libraries and serve them. We can approach this step by typing the commands shown below:
 ```
 $ sudo nano /etc/systemd/system/kestrel-example.service
 [Unit]
@@ -34,7 +34,7 @@ Environment=ASPNETCORE_ENVIRONMENT=Production
 WantedBy=multi-user.target
 ```
 
-Finally, to enable and run the KESTREL service:
+Finally, the only thing left to do is to enable and start the KESTREL service:
 ```
 $ systemctl enable kestrel-example.service
 $ systemctl start kestrel-example.service
