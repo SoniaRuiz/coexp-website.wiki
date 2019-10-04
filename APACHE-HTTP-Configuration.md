@@ -1,0 +1,53 @@
+## APACHE HTTP Configuration
+
+Finally, we need to configure APACHE HTTP server to be able to serve both CoExp API and CoExp .NET Core MVC webpage.
+
+First, let's configure APACHE to serve CoExp API. For security and best-practices reasons, this configuration will be added into a '.conf' file within the '/etc/httpd/conf.d/' folder. 
+**Important:** notice that the port specified in the following chunk of code is the same one specified when we configured Plumber:
+
+```
+$ nano /etc/httpd/conf.d/example.conf
+
+    <Proxy *>
+        Allow from localhost
+    </Proxy>
+    RedirectMatch permanent ^/api_test$ /api_test/
+    RewriteEngine on
+    RewriteCond %{HTTP:Upgrade} =websocket
+    RewriteRule /api_test/(.*) ws://localhost:8000/$1 [P,L]
+    RewriteCond %{HTTP:Upgrade} !=websocket
+    RewriteRule /api_test/(.*) http://localhost:8000/$1 [P,L]
+    ProxyPass /api_test/ http://localhost:8000/ connectiontimeout=3000 timeout=3000
+    ProxyPassReverse /api_test/ http://localhost:8000/
+    Header edit Location ^/ /api_test/
+    ProxyRequests Off
+
+```
+
+In the same we as we did in the previous step, we will add the CoExp .NET Core MVC webpage configuration into the '/etc/httpd/conf.d/example.conf' file:
+
+```
+$ nano /etc/httpd/conf.d/example.conf
+    <Proxy *>
+        Allow from localhost
+    </Proxy>
+    RedirectMatch permanent ^/coexp_test$ /coexp_test/
+    RewriteEngine on
+    RewriteCond %{HTTP:Upgrade} =websocket
+    RewriteRule /coexp_test/(.*) ws://localhost:5004/coexp_test/$1 [P,L]
+    RewriteCond %{HTTP:Upgrade} !=websocket
+    RewriteRule /coexp_test/(.*) http://localhost:5004/coexp_test/$1 [P,L]
+    ProxyPass /coexp_test/ http://localhost:5004/coexp_test/ connectiontimeout=3000 timeout=3000
+    ProxyPassReverse /coexp_test/ http://localhost:5004/coexp_test/
+    Header edit Location ^/ /coexp_test/
+    ProxyRequests Off
+
+```
+ 
+Finally, the last step of this tutorial will be to restart APACHE HTTP server to apply the changes done in the '/etc/httpd/conf.d/example.conf' file:
+
+```
+$ apachectl restart
+```
+
+That's all!
