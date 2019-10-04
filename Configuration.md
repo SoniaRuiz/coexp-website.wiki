@@ -25,7 +25,7 @@ All steps and code snippets shown in the present document have been tested in a 
 * [CoExp R suit-of-packages](https://github.com/juanbot/CoExpNets) (author: [Juan A. Botía](https://github.com/juanbot/)) installed.
 
 
-To test whether your server meets the criteria above, you can type the following commands in your LINUX terminal:
+To test whether your server meets the criteria above, you may want to type the following commands in your LINUX terminal:
 
 ```
 # To check your operating system version:
