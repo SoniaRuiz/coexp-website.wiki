@@ -30,7 +30,7 @@ api.getNetworkCategories = function(){
 ```
 Once we have the API file created (let's call it 'api.R'), the next step would be to expose it. This step is even simpler than the previous one: we only need to open an R console and type the following commands. 
 
-**Important:** because we want to expose [CoExp R suit-of-packages](https://github.com/juanbot/CoExpNets) (author: [Juan A. Botía](https://github.com/juanbot/)) methods, we previously need to load CoExp R libraries in our R console. If we omit this step, Plumber package will not be able to publish a non-loaded CoExp R package.
+**Important:** because we want to expose [CoExp R suit-of-packages](https://github.com/juanbot/CoExpNets) (author: [Juan A. Botía](https://github.com/juanbot/)) methods, we previously need to load the necessary CoExp R libraries in our R console. If we omit this step, Plumber package will not be able to publish the methods of a non-loaded CoExp R package.
 ```
 # First, we load and initiate CoExp R libraries:
 source("our_path/coexp/coexpression.R",chdir=T)
