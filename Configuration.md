@@ -13,7 +13,7 @@ In this sense, we have made an ethical choice proclaiming the right to learn and
 
 
 ## CoExp Webpage Configuration
-To configure CoExp Webpage in a Linux environment, it is necessary to follow a few steps detailed in this section.
+To configure CoExp Webpage in a Linux environment, it is necessary to follow a set of steps that have been detailed in this Wiki Section.
 
 ### Pre-requisites
 
