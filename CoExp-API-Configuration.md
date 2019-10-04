@@ -1,6 +1,6 @@
 ## CoExp API configuration
 
-To address the creation of CoExp API, we have chosen [Plumber](https://www.rplumber.io/) R package. Thus, first of all, let's install Plumber package.
+We have chosen [Plumber](https://www.rplumber.io/) R package to address the creation of CoExp API. Thus, first of all, we have to install R Plumber package.
 
 To install the latest stable version from CRAN, we can type the following command:
 ```
