@@ -17,7 +17,7 @@ To configure CoExp Webpage in a Linux environment, it is necessary to follow a s
 
 ### Pre-requisites
 
-All steps and code snippets detailed in the present document have been tested in a server which met the following pre-requisites:
+All steps and code snippets shown in the present document have been tested in a server which met the following pre-requisites:
  
 * Operating system: CentOS Linux 7 (Core)
 * Apache HTTP Server: Apache/2.4.6 (CentOS)
@@ -38,8 +38,8 @@ $ R
 $ httpd -v
 ```
 
-[[CoExp API Configuration|CoExp API Configuration]]
+## Table of contents:
 
-[[CoExp .NET Core MVC configuration|CoExp .NET Core MVC configuration]]
-
-[[APACHE HTTP Configuration|CoExp .NET Core MVC configuration]]
+* [[CoExp API Configuration|CoExp API Configuration]]
+* [[CoExp .NET Core MVC configuration|CoExp .NET Core MVC configuration]]
+* [[APACHE HTTP Configuration|CoExp .NET Core MVC configuration]]
