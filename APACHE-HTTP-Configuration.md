@@ -1,3 +1,7 @@
+## Previous:
+
+* [[CoExp .NET Core MVC configuration|CoExp .NET Core MVC configuration]]
+
 ## APACHE HTTP Configuration
 
 Once we have finished the configuration proposed on both [[CoExp API Configuration|CoExp API Configuration]] and [[CoExp .NET Core MVC configuration|CoExp .NET Core MVC configuration]] tutorials, it is time to configure APACHE HTTP server. The proposed Apache HTTP configuration will make able to serve both CoExp API methods and CoExp .NET Core MVC webpage.
@@ -50,11 +54,10 @@ $ apachectl restart
 To test whether APACHE HTTP server is working and serving our API and MVC webpage correctly, we can type the following commands:
 
 ```sh
-## To test the API
+## To test the API (the output of this method should be: ["CoExpROSMAP","gtexv6","10UKBEC","CoExpGTExV7","nabec"])
 $ curl http://localhost/api_test/getNetworkCategories
-["CoExpROSMAP","gtexv6","10UKBEC","CoExpGTExV7","nabec"]
 
-## To test the MVC webpage (the output will be the webpage in HTML format)
+## To test the MVC webpage (in this case, the output will be the CoExp webpage itself in HTML format)
 $ curl http://localhost/coexp_test/Run/Annotated/
 ````
 
