@@ -42,6 +42,6 @@ $ systemctl start kestrel-example.service
 
 That's all!
 
-## Table of contents:
+## Next:
 
 * [[APACHE HTTP Configuration|CoExp .NET Core MVC configuration]]
