@@ -1,3 +1,7 @@
+### Previous:
+
+* [[CoExp API Configuration|CoExp API Configuration]]
+
 ## CoExp .NET Core MVC configuration
 
 Now, let's configure the CoExp MVC webpage.
@@ -42,6 +46,6 @@ $ systemctl start kestrel-example.service
 
 That's all!
 
-## Next:
+### Next:
 
 * [[APACHE HTTP Configuration|CoExp .NET Core MVC configuration]]
