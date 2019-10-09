@@ -18,7 +18,7 @@ Next, we need to create the API to expose CoExp R methods. This step might sound
 ```R
 ## 1. To publish a GET version of the CoExp R function called 'getNetworkCategories()':
 #' @get /getNetworkCategories 
-api.getNetworkCategories = function(){ #this is the name of my API function
+coexpapi.getNetworkCategories = function(){ #this is the name of my API function
   print("getNetworkCategories() GET method has requested!") # this is just a friendly message
   getNetworkCategories() # requesting the original CoExp R method
 }
@@ -26,7 +26,7 @@ api.getNetworkCategories = function(){ #this is the name of my API function
 ## 2. On the other hand, to publish the POST version of the same method described above:
 #' @post /getNetworkCategories
 #' @json # Because we are using POST, we have to specify the format of the parameters
-api.getNetworkCategories = function(){
+coexpapi.getNetworkCategories = function(){
   print("getNetworkCategories() POST method has been requested!")
   getNetworkCategories()
 }
