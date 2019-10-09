@@ -45,3 +45,7 @@ r$run(port=8000)
 ```
 
 That's all!
+
+## Next:
+
+* [[CoExp .NET Core MVC configuration|CoExp .NET Core MVC configuration]]
