@@ -1,3 +1,7 @@
+### Previous:
+
+* [[Configuration|Configuration]]
+
 ## CoExp API configuration
 
 We have chosen [Plumber](https://www.rplumber.io/) R package to address the creation of CoExp API. Thus, first of all, we have to install R Plumber package.
@@ -46,6 +50,6 @@ r$run(port=8000)
 
 That's all!
 
-## Next:
+### Next:
 
 * [[CoExp .NET Core MVC configuration|CoExp .NET Core MVC configuration]]
