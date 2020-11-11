@@ -1,9 +1,9 @@
 # CoExp Webpage Configuration
 
 ## Why .NET Core?
-As a scientific group trying to improve human health through neurogenetics and the use of transcriptomic data, in RytenLab group we truly believe in the huge importance of free-software development to foster the spread of scientific knowledge around the world.
+As a scientific group trying to improve human health through the use of transcriptomic data, in RytenLab group we truly believe in the huge importance of free-software development to foster the spread of scientific knowledge around the world.
 
-In this sense, we have made an ethical choice proclaiming the right to learn and to share what we have learned with others. Therefore, CoExp Webpage has been developed using only free software tools and programming languages:
+In this sense, we have made an ethical choice proclaiming the right to learn and to share what we have learned with others. Therefore, CoExp Website has been developed using only open-source software tools and programming languages:
 
 * [.NET Core](https://dotnet.microsoft.com) - The web framework used.
 * [MVC](https://dotnet.microsoft.com/apps/aspnet/mvc) - The design pattern used.
@@ -12,8 +12,8 @@ In this sense, we have made an ethical choice proclaiming the right to learn and
 * [Kestrel](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel?view=aspnetcore-3.0) - Web server natively used by .NET Core web applications.
 
 
-## CoExp Webpage Configuration
-To configure CoExp Webpage in a Linux environment, it is necessary to follow a series of steps that have been detailed in this Wiki Section.
+## CoExp Website Configuration
+To configure CoExp Website in a Linux environment, it is necessary to follow a series of steps that have been detailed in this Wiki Section.
 
 ### Pre-requisites
 
