@@ -5,6 +5,8 @@
   * [[CoExp ASP.NET Core MVC configuration|CoExp ASP.NET Core MVC configuration]]
   * [[APACHE HTTP Configuration|APACHE HTTP Configuration]]
 * Docker
-  * [[Dockerize the UI|Dockerize the UI]]
-  * [[Dockerize the backend|Dockerize the backend]]
-  * [[Docker-compose|Docker-compose]]
+  * [[Install the docker images of CoExp Web Application|Install the docker images of CoExp Web Application]]
+  * Generate your own docker images of CoExp:
+    * [[Dockerize the UI|Dockerize the UI]]
+    * [[Dockerize the backend|Dockerize the backend]]
+    * [[Docker-compose|Docker-compose]]
