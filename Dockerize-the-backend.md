@@ -1,6 +1,6 @@
 1. Copy the file [coexp_api.R](https://github.com/SoniaRuiz/coexp-website/blob/master/coexp_api.R) into your folder. In this example, we will copy it into the folder '/var/www/R-coexp'.
 
-2. Generate a Dockerfile with the following content and place it within the folder '/var/www/R-coexp'. This example contains the basic commands to install CoExpNets R package. As this is just an example, so please install any other R package you may need. 
+2. Generate a Dockerfile with the following content and place it within the folder '/var/www/R-coexp'. This example contains the basic commands to install the ROSMAP networks from the family of CoExpNets R packages. This is just an example, so please modify the following file to install any other R package you may need. 
 
 ```console
 FROM rocker/tidyverse
