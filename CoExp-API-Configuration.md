@@ -5,9 +5,8 @@
 ## CoExp API configuration
 
 We have chosen [Plumber](https://www.rplumber.io/) R package to create an API to expose the [CoExpNets](https://github.com/juanbot/CoExpNets) methods.
-First, we install the Plumber package.
 
-To install the latest stable version from CRAN, we can type the following command:
+First, we install the Plumber package. To install the latest stable version from CRAN, we can type the following command:
 ```R
 install.packages("plumber")
 ```
