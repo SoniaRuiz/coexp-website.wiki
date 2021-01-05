@@ -27,4 +27,4 @@ docker-compose up
 localhost:8088
 ```
 
-If everything has gone as expected, you should now be able to work with your local (and dockerized) version of CoExp Web Application.
+If everything has gone as expected, your local (and dockerized) version of CoExp Web Application will be ready to be used!
