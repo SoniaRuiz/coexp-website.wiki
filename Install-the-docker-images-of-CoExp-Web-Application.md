@@ -1,4 +1,4 @@
-# How to install a dockerized version of the CoExp Web Application
+# How to install a dockerized version of CoExp Web Application
 
 This tutorial contains the instructions to install a local version of the CoExp Web Application by making use of the Docker technology.
 All the commands shown in this document have been tested in a Ubuntu18.04 machine.
