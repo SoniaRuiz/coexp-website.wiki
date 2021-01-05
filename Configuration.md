@@ -41,4 +41,5 @@ $ httpd -v
 
 ## Table of contents:
 
-* Next --> [[CoExp API Configuration|CoExp API Configuration]]
+* Next:
+[[CoExp API Configuration|CoExp API Configuration]]
