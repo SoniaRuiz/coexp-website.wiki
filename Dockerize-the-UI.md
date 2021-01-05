@@ -1,17 +1,25 @@
-1. Download the web from Github and build the libraries. In this example, the Github repo will be downloaded in the '/var/www/CoExp_docker' path:
+1. Download CoExp Web Application from Github and make any desired change on the code. In this example, the Github repo will be downloaded into the '/var/www/CoExp_docker' path:
 
 ```console
 
 cd /var/www/CoExp_docker
 sudo rm -R CoExp_Web
 sudo git clone --branch master https://github.com/SoniaRuiz/CoExp_Web.git
+
+```
+
+2. Build the libraries of the project:
+
+```console
+
+cd /var/www/CoExp_docker
 cd CoExp_Web
 sudo dotnet publish -f netcoreapp2.1 -c Release
 
 ```
 
 
-2. Generate a Dockerfile with the following content (the Dockerfile will be placed in the '/var/www/CoExp_docker' path):
+3. Generate a Dockerfile with the following content (the Dockerfile will be placed in the '/var/www/CoExp_docker' path too). The Dockerfile must be named as 'Dockerfile', without indicating a file extension:
 
 
 ```console
@@ -24,7 +32,7 @@ ENTRYPOINT ["dotnet", "mvc/CoExp_Web.dll"]
 ```
 
 
-3. Build the docker image:
+4. Build the docker image:
 
 ```console
 
@@ -34,7 +42,7 @@ sudo docker build -t coexp:ui -f Dockerfile .
 ```
 
 
-4. Run the docker image to test it works: 
+5. Run the docker image to test it works: 
 
 ```console
 
