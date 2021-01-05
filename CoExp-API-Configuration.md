@@ -52,4 +52,4 @@ That's all!
 
 ### Next:
 
-* [[CoExp ASP.NET Core MVC configuration|CoExp .NET Core MVC configuration]]
+* [[CoExp ASP.NET Core MVC configuration|CoExp ASP.NET Core MVC configuration]]
