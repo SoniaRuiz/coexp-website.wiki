@@ -1,13 +1,13 @@
 ## Previous:
 
-* [[CoExp .NET Core MVC configuration|CoExp .NET Core MVC configuration]]
+* [[CoExp ASP.NET Core MVC configuration|CoExp ASP.NET Core MVC configuration]]
 
 ## APACHE HTTP Configuration
 
-Once we have finished the configuration proposed on both [[CoExp API Configuration|CoExp API Configuration]] and [[CoExp .NET Core MVC configuration|CoExp .NET Core MVC configuration]] tutorials, it is time to configure APACHE HTTP server. The proposed Apache HTTP configuration will make able to serve both CoExp API methods and CoExp .NET Core MVC webpage.
+Once we have finished the configuration proposed on the previous tutorials ([[CoExp API Configuration|CoExp API Configuration]] and [[CoExp ASP.NET Core MVC configuration|CoExp ASP.NET Core MVC configuration]]), it is time to configure the APACHE HTTP server. The proposed configuration will allow to serve both CoExp API methods and CoExp ASP.NET Core libraries.
 
-First, we will address the APACHE configuration to serve CoExp API methods. For security and best-practices reasons, this configuration will be added into a '.conf' file within the '/etc/httpd/conf.d/' folder. 
-**Important:** notice that the port specified in the following snipped is the same one specified when we configured Plumber library loading:
+First, we will address the APACHE configuration to serve the CoExp API methods. For security reasons, this configuration will be added within a '.conf' file in the '/etc/httpd/conf.d/' folder. 
+**Important:** notice that the port specified in the following snipped is the same one specified when we configured Plumber library:
 
 ```sh
 $ nano /etc/httpd/conf.d/example.conf
@@ -26,7 +26,7 @@ Header edit Location ^/ /api_test/
 ProxyRequests Off
 ```
 
-Next, we will address the APACHE configuration to serve CoExp MVC webpage. Thus, in the same we as we did in the previous step, we will add the CoExp .NET Core MVC webpage configuration into the '/etc/httpd/conf.d/example.conf' file:
+Next, we will address the APACHE configuration to serve CoExp MVC webpage. Thus, in the same we as we did in the previous step, we will add the CoExp ASP.NET Core libraries into the '/etc/httpd/conf.d/example.conf' file:
 
 ```sh
 $ nano /etc/httpd/conf.d/example.conf
